@@ -1,0 +1,26 @@
+# Build output
+build/
+*.o
+*.a
+*.obj
+*.lib
+
+# Executables
+boids
+boids.exe
+bench
+bench.exe
+run_tests
+run_tests.exe
+tests_asan
+bench_asan
+
+# Test artifacts
+test_output.txt
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
